@@ -1,0 +1,10 @@
+Metric,Before,After
+rows,541909,534129
+columns,8,11
+duplicate_rows,5268,0
+missing_cells,136534,132565
+missing_customer_id,135080,132565
+invalid_dates,0,0
+non_positive_quantity,10624,9251
+negative_unit_price,2,0
+cancelled_invoice_rows,9288,9251
